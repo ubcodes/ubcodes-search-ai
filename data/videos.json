@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1",
+    "title": "Build and Deploy a blog with Subscription & Comments | Nextjs,Sanity, Tailwind,TypeScript, MailChimp",
+    "description": "In this tutorial, we'll build and deploy a blog with comments and subscriptions as special features, we will also implement other functionalities such as Recent posts and related posts using Next.js 14, Typescript, Tailwindcss, and Sanity CMS.",
+    "thumbnail_url": "https://i9.ytimg.com/vi/IhhR7D7G2B0/maxresdefault.jpg?v=660878c4&sqp=CJyLrcoG&rs=AOn4CLAr5XCQYNqWvsfzSdB6NyioploR9Q",
+    "video_url": "https://youtu.be/IhhR7D7G2B0",
+    "tags": ["nextjs", "react", "tutorial", "web development", "javascript"],
+    "published_date": "2024-03-31"
+  },
+  {
+    "id": "2",
+    "title": "Introduction to Headless CMS | Caisy",
+    "description": "As developers embark on a new project, weighing the specific application needs carefully is crucial. Will your application necessitate frequent content updates? With the digital landscape expanding beyond traditional websites, there arises a need for a centralized platform that can seamlessly distribute content across diverse platforms and devices.",
+    "thumbnail_url": "https://i9.ytimg.com/vi_webp/9wucIHO5EFQ/maxresdefault.webp?v=661c4728&sqp=CMiNrcoG&rs=AOn4CLBdQ--1SK_DwEQ50p6RE1EfmQPIcA",
+    "video_url": "https://youtu.be/HRbeT1V7h6Y",
+    "tags": ["typescript", "programming", "tutorial", "javascript", "web development"],
+    "published_date": "2024-02-10"
+  },
+  {
+    "id": "3",
+    "title": "Using GraphQL with React and Apollo Client - Crash Course",
+    "description": "In this crash course, I'll take you through  GraphQL, React, and Apollo Client, giving you the essential knowledge to build powerful and efficient web applications.",
+    "thumbnail_url": "https://i9.ytimg.com/vi/vy9x1Rn0arY/sddefault.jpg?v=64e2966e&sqp=CMiNrcoG&rs=AOn4CLBBm_NWUpmAWalrjt2CmCf0O4RWqQ",
+    "video_url": "https://youtu.be/vy9x1Rn0arY",
+    "tags": ["graphql", "apollo", "api", "react", "javascript"],
+    "published_date": "2023-08-21"
+  },
+  {
+    "id": "4",
+    "title": "📱 Build an E-Wallet Mobile App with React Native | Beginner's Tutorial🚀",
+    "description": "Join me in this step-by-step tutorial where we'll create an e-wallet mobile app UI using React Native, a powerful framework for building mobile applications.",
+    "thumbnail_url": "https://i9.ytimg.com/vi/PkSpw3dLObU/maxresdefault.jpg?v=65202019&sqp=CPiWrcoG&rs=AOn4CLApd-oEHgZ38lcKNb2s0CzLwJY2uw",
+    "video_url": "https://youtu.be/PkSpw3dLObU",
+    "tags": ["reactnative", "search", "database", "tutorial", "mobileapp"],
+    "published_date": "2023-10-07"
+  },
+  {
+    "id": "5",
+    "title": "How to install Android Studio with React Native",
+    "description": "In this tutorial, learn how to install Android Studio with React Native in easy-to-follow steps.",
+    "thumbnail_url": "https://i9.ytimg.com/vi_webp/iOgBhLgoncg/maxresdefault.webp?v=663c08a5&sqp=CKSZrcoG&rs=AOn4CLBCmP1G8-19WtF5t1eHGAkm4HUyzQ",
+    "video_url": "https://youtu.be/iOgBhLgoncg",
+    "tags": ["reactnative", "androidstudio", "mobileapp", "tutorial"],
+    "published_date": "2024-05-09"
+  }
+]
+
